@@ -1,14 +1,14 @@
 import random
 
-S=random.randint(1, 20)
+s=random.randint(1, 20)
 
-N=0
-while S!=N :
-  N=int(input("n"))
-  if N<S :
+n=0
+while s!=n :
+  n=int(input("n"))
+  if n<s :
     print("trop,petit")
 
-  elif N>S :
+  elif n>s :
     print("trop,grand")
 
   else:
